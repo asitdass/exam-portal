@@ -26,7 +26,7 @@ export default async function DashboardLayout({
                 href="/dashboard"
                 className="text-xl font-bold text-blue-600 dark:text-blue-400"
               >
-                Exam Portal
+                Prepify
               </Link>
               <div className="flex items-center gap-4">
                 <Link

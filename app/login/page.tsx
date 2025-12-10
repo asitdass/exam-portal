@@ -37,7 +37,7 @@ export default function LoginPage() {
               <BookOpen className="w-8 h-8 text-blue-600 dark:text-blue-400" />
             </div>
             <h1 className="text-3xl font-bold text-zinc-900 dark:text-zinc-50 mb-2">
-              Exam Portal
+              Prepify
             </h1>
             <p className="text-zinc-600 dark:text-zinc-400">
               Sign in to continue your exam preparation

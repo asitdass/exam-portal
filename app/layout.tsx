@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Exam Portal - Prepare for Competitive Exams",
+  title: "Prepify - Prepare for Competitive Exams",
   description: "Comprehensive exam preparation platform for JEE Main, CAT, NEET and more",
 };
 
