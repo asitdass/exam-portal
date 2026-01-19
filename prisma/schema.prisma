@@ -1,0 +1,27 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model exams {
+  id       String @id @default(auto()) @map("_id") @db.ObjectId
+  /// Field referred in an index, but found no data to define the type.
+  examType Json?  @unique(map: "examType_1")
+}
+
+model users {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  v           Int      @map("__v")
+  createdAt   DateTime @db.Date
+  email       String   @unique(map: "email_1")
+  /// Could not determine type: the field only had null or empty values in the sample set.
+  enrollments Json?
+  image       String
+  name        String
+  updatedAt   DateTime @db.Date
+}
